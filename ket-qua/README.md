@@ -13,7 +13,7 @@ Hồ sơ nhóm HaiDang hoàn thành theo phân công trong `TEAM.md`. Quân ph�
 
 CAB-B01: 55 cờ = 26 hồ sơ + 17 DMS + 12 OMS. Có 52 cờ cao và 3 cờ trung bình. `issue_list.csv` chứa 55 dòng đối chiếu, bao phủ đủ 12/12 cờ OMS cao. Không có đáp án CAB-B01 nên không công bố điểm hoặc recall của lô chấm.
 
-Các nhóm quy tắc điểm cộng chưa triển khai. Quyết định kỹ thuật HOLD được ghi trong `quyet_dinh_lo.md`, có căn cứ và điều kiện gỡ Hold; Hải Đăng đã đồng ý theo xác nhận của người dùng. Biên bản đối chiếu lần hai trong `bien_ban_kiem_cheo.md` và `kiem_cheo.csv` ghi khớp số liệu 55/55 issue và được Hưng kiểm chéo, xác nhận.
+Các nhóm quy tắc điểm cộng chưa triển khai. Quyết định kỹ thuật HOLD được ghi trong `quyet_dinh_lo.md`; Hải Đăng xác nhận giữ nguyên HOLD vì lab hôm nay chỉ thực hiện QC tự động và báo cáo. Các chỉnh sửa và điều kiện đánh giá lại được giữ ở mức khuyến nghị sau QC. Biên bản đối chiếu lần hai trong `bien_ban_kiem_cheo.md` và `kiem_cheo.csv` ghi khớp số liệu 55/55 issue và được Hưng kiểm chéo, xác nhận.
 
 ## Chạy lại
 
@@ -37,7 +37,7 @@ python -X utf8 src/kiem_tra_ban_nop.py
 - `report_CAB-B01.csv`: đầu ra checker hiện tại; không sửa tay.
 - `issue_list.csv`: kết luận đối chiếu bảng/ảnh, hướng sửa và người phụ trách; đã được nhóm rà soát và Hưng kiểm chéo.
 - `issue/`: ảnh overlay cho các cờ và 5 mẫu ngoài cờ, biểu đồ EAR, hai ảnh cắt gốc để phân biệt mắt mở/nhắm.
-- `kiem_ngoai_co.csv`: OMS 1, 5, 14, 25, 36. Ảnh 36 có ứng viên thiếu nhãn trẻ; mẫu chọn chủ đích không đại diện thống kê toàn lô.
+- `kiem_ngoai_co.csv`: OMS 1, 5, 14, 25, 36. Hải Đăng xác nhận ảnh 36 cần annotation `person` với `age=child` cho trẻ trong `child_seat ann=237`; khuyến nghị bổ sung sau QC, chưa sửa nhãn lab. Mẫu chọn chủ đích không đại diện thống kê toàn lô. Kết luận reviewer này cập nhật trạng thái ứng viên trong các báo cáo cá nhân đã lập trước đó.
 - `report_CAB-L01.csv`, `cham_CAB-L01.txt`: kết quả luyện cuối cùng.
 - `report_CAB-L01_baseline.csv`, `cham_CAB-L01_baseline.txt`: chạy lại bốn checker cơ bản từ bản khởi đầu để so trước/sau.
 - `prompt_ai.md`, `ai_test_results.csv`: đặc tả AI và kết quả 5 ca sai, 5 ca đúng. Tests chạy lại các ca bằng hàm thực tế.

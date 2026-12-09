@@ -13,6 +13,21 @@
     "2A202603190": true
   },
   "o5_da_xac_nhan": true,
+  "bo_sung_reviewer": {
+    "ngay": "2026-12-09",
+    "mssv": "2A202603190",
+    "ho_ten": "Nguyễn Hải Đăng",
+    "nguon": "Người dùng yêu cầu giữ HOLD vì lab hôm nay chỉ auto QC; giữ các chỉnh sửa ở mức khuyến nghị; xác nhận OMS 36 cần annotation person child.",
+    "quyet_dinh": "HOLD",
+    "pham_vi": "QC tự động và báo cáo kết quả; các chỉnh sửa chỉ là khuyến nghị sau QC, chưa áp dụng lên dữ liệu lab.",
+    "oms_36": {
+      "child_seat_ann_id": 237,
+      "ket_luan": "Thiếu annotation person với age=child cho trẻ trong ghế trẻ em",
+      "da_xac_nhan": true,
+      "khuyen_nghi": "Bổ sung annotation person với age=child trên bản dữ liệu được phép sửa sau QC",
+      "da_sua_nhan": false
+    }
+  },
   "da_nop_lms": false,
   "cho_phep_commit_push": false
 }

@@ -32,13 +32,15 @@
 - **I-042:** mắt ở ảnh gốc cab_1004 frame 100 nhắm thật; sửa nhãn mắt, không kéo điểm để khớp nhãn sai.
 - **I-050:** ngực ann=219 bị che; thiếu mask không đủ căn cứ để vẽ thêm dây. Cần sửa `belt=unknown` sau xác nhận vùng che.
 - **I-051:** hông ann=246 ở S3 và dây S3 đã có; sửa seat từ S4 về S3.
-- **Mẫu ngoài cờ OMS 36:** thấy hình trẻ trong child_seat ann=237 nhưng không có person child tương ứng. Giữ trong danh sách ứng viên lỗi lọt để kiểm chéo trước sửa nhãn.
+- **Mẫu ngoài cờ OMS 36:** thấy hình trẻ trong child_seat ann=237 nhưng không có person child tương ứng. Tại lượt kiểm chéo ban đầu, ca này được giữ ở mức ứng viên lỗi lọt. Nguyễn Hải Đăng xác nhận ngày 09/12/2026 rằng cần annotation `person` với `age=child`; ghi nhận bổ sung nhãn là khuyến nghị sau QC, chưa sửa đầu vào lab.
 
 ## Kết luận bàn giao
 
 Giữ kết luận có vấn đề cần xử lý ở 55 cờ hiện tại; không coi 55 cờ là 55 nguyên nhân độc lập, không quy đổi thành precision 100%. Giữ đề xuất không bàn giao lô vì hồ sơ đồng ý và chia tập chưa đạt.
 
 Nguyễn Tuấn Hưng xác nhận kết quả kiểm chéo và bàn giao cho Nguyễn Hải Đăng chốt HOLD. Phạm vi xem ảnh/video và giới hạn lấy mẫu nêu trên được giữ nguyên; không suy rằng đã xem toàn bộ video từ việc xác nhận kết quả.
+
+Bổ sung từ reviewer Nguyễn Hải Đăng ngày 09/12/2026: giữ nguyên HOLD vì phạm vi lab hôm nay là QC tự động và báo cáo; các chỉnh sửa được giữ trong khuyến nghị cho giai đoạn sau.
 
 ## Chạy lại
 
