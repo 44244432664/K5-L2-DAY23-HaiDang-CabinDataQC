@@ -1,0 +1,18 @@
+{
+  "ngay": "2026-12-09",
+  "mui_gio": "Asia/Saigon",
+  "nguon": "Người dùng xác nhận trong cuộc trò chuyện: Đã hoàn thành và xác nhận tất cả",
+  "pham_vi": "Nhóm đã trực tiếp rà phần được giao; Hưng đã kiểm chéo; Hải Đăng đồng ý HOLD; cả 5 người đồng ý 6 điểm Ô 5 đều là 2/3.",
+  "kiem_cheo": {"mssv": "2A202603199", "ho_ten": "Nguyễn Tuấn Hưng", "da_xac_nhan": true},
+  "quyet_dinh": {"mssv": "2A202603190", "ho_ten": "Nguyễn Hải Đăng", "gia_tri": "HOLD", "da_xac_nhan": true},
+  "bao_cao_ca_nhan": {
+    "2A202603171": true,
+    "2A202603050": true,
+    "2A202603166": true,
+    "2A202603199": true,
+    "2A202603190": true
+  },
+  "o5_da_xac_nhan": true,
+  "da_nop_lms": false,
+  "cho_phep_commit_push": false
+}

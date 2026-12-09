@@ -1,0 +1,47 @@
+Cờ: 40 | trúng riêng biệt: 26 | trùng: 10 | cờ nhầm: 4
+Bắt buộc: precision 86.7%, recall 100.0% (26/26)
+Điểm script bắt buộc: 40/40
+Điểm cộng: precision 0.0%, recall 0.0% (0/5)
+
+Recall theo loại lỗi:
+  bat_buoc dms dao_trai_phai: 1/1
+  bat_buoc dms end_nho_hon_start: 1/1
+  bat_buoc dms ngap_lech: 1/1
+  bat_buoc dms nham_khong_su_kien: 1/1
+  bat_buoc dms nhan_mat_sai: 1/1
+  bat_buoc dms occ_va_out: 1/1
+  bat_buoc dms su_kien_qua_ngan: 1/1
+  bat_buoc dms trung_point_id: 1/1
+  bat_buoc hoso gps: 1/1
+  bat_buoc hoso o_thieu: 3/3
+  bat_buoc hoso phieu_da_rut: 1/1
+  bat_buoc hoso phieu_thieu_muc: 1/1
+  bat_buoc hoso ro_ri_nguoi: 1/1
+  bat_buoc hoso synth_trong_test: 2/2
+  bat_buoc hoso ten_that: 1/1
+  bat_buoc hoso thieu_phieu: 1/1
+  bat_buoc oms mask_phu_tay: 1/1
+  bat_buoc oms pose_dao_lr: 1/1
+  bat_buoc oms pose_thieu_scope: 1/1
+  bat_buoc oms that_day_khong_mask: 1/1
+  bat_buoc oms thieu_thuoc_tinh: 1/1
+  bat_buoc oms tre_ghe_lai: 1/1
+  bat_buoc oms trung_ghe: 1/1
+  diem_cong dms diem_ngoai_hop: 0/1
+  diem_cong dms nhay_diem: 0/1
+  diem_cong oms belt_doan: 0/1
+  diem_cong oms seat_theo_dau: 0/1
+  diem_cong oms thieu_tre: 0/1
+
+Lỗi bỏ lọt:
+  CAB-L01-002 dms cab_9001 150-150  skeleton mattrai nhảy >10% bề rộng mặt trong 1 frame
+  CAB-L01-011 dms cab_9004 260-260  điểm 12 nằm ngoài hộp mặt
+  CAB-L01-014 oms 3 ann=19  người nghiêng đầu sang S4 nhưng hông ở S5; seat tính theo hông
+  CAB-L01-026 oms 13 ann=73  S4 bị che ngực nhưng belt=fastened (phải là unknown)
+  CAB-L01-028 oms 15 ann=83  trẻ trong ghế trẻ em S4 không có nhãn person (script chỉ thấy ghế trẻ em 'trống')
+
+Ca hợp lệ bị cờ nhầm:
+Cờ không khớp đáp án nào: 4
+  oms thieu_mat_na: 2
+  dms frame_thieu_su_kien: 1
+  dms su_kien_vs_frame: 1

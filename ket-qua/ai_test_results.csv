@@ -1,0 +1,11 @@
+ca,ky_vong,so_co,thuc_te,dat
+sai_1_thieu_ma,thieu_phieu,1,thieu_phieu,True
+sai_2_ma_khong_ton_tai,phieu_khong_ton_tai,1,phieu_khong_ton_tai,True
+sai_3_sai_nguoi,phieu_sai_nguoi,1,phieu_sai_nguoi,True
+sai_4_da_rut,phieu_khong_hop_le,1,phieu_khong_hop_le,True
+sai_5_thieu_tick,phieu_khong_hop_le,1,phieu_khong_hop_le,True
+dung_1_real_hop_le,khong_co_co,0,khong_co_co,True
+dung_2_synth,khong_co_co,0,khong_co_co,True
+dung_3_synthetic,khong_co_co,0,khong_co_co,True
+dung_4_nguoi_khac_hop_le,khong_co_co,0,khong_co_co,True
+dung_5_file_khac,khong_co_co,0,khong_co_co,True

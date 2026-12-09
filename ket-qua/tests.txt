@@ -1,0 +1,24 @@
+test_csv_bom_and_invalid_position (test_qc.GradingTest.test_csv_bom_and_invalid_position) ... ok
+test_duplicate_and_clip_warning_do_not_increase_recall (test_qc.GradingTest.test_duplicate_and_clip_warning_do_not_increase_recall) ... ok
+test_optional_false_positive_does_not_lower_required_precision (test_qc.GradingTest.test_optional_false_positive_does_not_lower_required_precision) ... ok
+test_overlapping_location_does_not_match_other_type (test_qc.GradingTest.test_overlapping_location_does_not_match_other_type) ... ok
+test_report_comparison_ignores_order_and_preserves_counts_and_evidence (test_qc.GradingTest.test_report_comparison_ignores_order_and_preserves_counts_and_evidence) ... ok
+test_thresholds_are_closed_at_lower_bound (test_qc.GradingTest.test_thresholds_are_closed_at_lower_bound) ... ok
+test_ffmpeg_no_output_is_an_error (test_qc.StudentToolsTest.test_ffmpeg_no_output_is_an_error) ... ok
+test_missing_age_can_be_reported_alongside_duplicate_seat (test_qc.StudentToolsTest.test_missing_age_can_be_reported_alongside_duplicate_seat) ... ok
+test_ai_five_bad_five_good (test_rules.RulesTest.test_ai_five_bad_five_good) ... ok
+test_consent_must_be_voluntary (test_rules.RulesTest.test_consent_must_be_voluntary) ... ok
+test_crossed_wrists_are_valid (test_rules.RulesTest.test_crossed_wrists_are_valid) ... ok
+test_ear_clip_baseline_and_minimum_duration (test_rules.RulesTest.test_ear_clip_baseline_and_minimum_duration) ... ok
+test_event_boundary_and_frame_gaps (test_rules.RulesTest.test_event_boundary_and_frame_gaps) ... ok
+test_gps_off_is_valid (test_rules.RulesTest.test_gps_off_is_valid) ... ok
+test_half_event_coverage_inclusive (test_rules.RulesTest.test_half_event_coverage_inclusive) ... ok
+test_mask_overlap_and_visible_wrist (test_rules.RulesTest.test_mask_overlap_and_visible_wrist) ... ok
+test_missing_face_group_and_contradictory_states (test_rules.RulesTest.test_missing_face_group_and_contradictory_states) ... ok
+test_missing_mask_uses_same_seat (test_rules.RulesTest.test_missing_mask_uses_same_seat) ... ok
+test_synth_alias_and_real_only_coverage (test_rules.RulesTest.test_synth_alias_and_real_only_coverage) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.078s
+
+OK

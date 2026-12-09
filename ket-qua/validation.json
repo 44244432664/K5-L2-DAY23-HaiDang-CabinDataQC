@@ -1,0 +1,100 @@
+{
+  "checks": [
+    {
+      "kiem_tra": "Unit tests",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Checker chạy được CAB-L01",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Report CAB-L01 tái tạo khớp toàn bộ 7 cột",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Checker chạy được CAB-B01",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Report CAB-B01 tái tạo khớp toàn bộ 7 cột",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Đạt mục tiêu lô luyện",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Ít nhất 20 issue, mã không trùng",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Mọi issue khớp cờ report hiện tại",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Bao phủ toàn bộ OMS mức cao",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Issue đủ bằng chứng, guideline, quyết định và người xử lý",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Ảnh bằng chứng được tham chiếu tồn tại",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Đủ 5 báo cáo cá nhân theo TEAM.md",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Có prompt AI và báo cáo nhóm",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Kết quả 5 sai + 5 đúng đầy đủ",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Đối chiếu lần hai trực tiếp từ dữ liệu nguồn",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Biên bản số liệu bao phủ toàn bộ issue",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Có biên bản đối chiếu và quyết định kỹ thuật HOLD",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Có xác nhận người dùng về kiểm chéo, HOLD, 5 báo cáo và Ô 5",
+      "dat": true
+    },
+    {
+      "kiem_tra": "Dữ liệu đầu vào tracked không thay đổi so với HEAD",
+      "dat": true
+    }
+  ],
+  "training": {
+    "precision": 0.8666666666666667,
+    "recall": 1.0
+  },
+  "CAB-B01": {
+    "flags": 55,
+    "by_part": {
+      "hoso": 26,
+      "dms": 17,
+      "oms": 12
+    },
+    "high_oms": 12,
+    "issues": 55
+  },
+  "report_sha256": "349b6af6716d70dcfb5b52b5afe136bc9dbfdd88a70a79fa28b3a03682dd5a6e",
+  "confirmation_source": "report/team/xac_nhan_nhom.json",
+  "manual_pending": [
+    "Từng người tự nộp LMS; bổ sung minh chứng các buổi trước nếu Coach yêu cầu"
+  ],
+  "publication_policy": "Không commit hoặc push theo yêu cầu người dùng"
+}
